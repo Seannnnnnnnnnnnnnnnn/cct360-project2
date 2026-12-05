@@ -1,0 +1,51 @@
+/* CCT360 Project 2: design tokens, Bootstrap theme override and two custom layouts */
+
+:root {
+    /* Colors (same values as the Figma style guide) */
+    --color-primary: #c2410c;
+    --color-primary-contrast: #ffffff;
+    --color-bg: #fffaf5;
+    --color-surface: #fbf0e4;
+    --color-border: #ead9c6;
+  
+    /* Spacing and radius */
+    --space-sm: 8px;
+    --space-md: 20px;
+    --radius: 8px;
+  
+    /* Override the Bootstrap primary theme tokens (light value, dark value) */
+    --bs-primary-base: var(--color-primary);
+    --bs-primary-bg: var(--color-primary);
+    --bs-primary-contrast: var(--color-primary-contrast);
+    --bs-primary-fg: light-dark(#c2410c, #fb923c);
+    --bs-primary-fg-emphasis: light-dark(#7c2d12, #fed7aa);
+    --bs-primary-bg-subtle: light-dark(#fde6d0, #3b2414);
+    --bs-primary-bg-muted: light-dark(#fbd5b0, #4d2f1a);
+    --bs-primary-border: light-dark(#e8a77a, #9a3412);
+  }
+  
+  /* Dark mode versions of the page colors */
+  [data-bs-theme="dark"] {
+    --color-bg: #1c1410;
+    --color-surface: #2b2118;
+    --color-border: #4a3a2c;
+  }
+  
+  body {
+    background-color: var(--color-bg);
+  }
+  
+  /* Custom Flexbox layout: the footer on every page */
+  .site-footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+    padding: var(--space-md);
+    background-color: var(--color-surface);
+  }
+  
+  .footer-links a + a {
+    margin-left: var(--space-md);
+  }
