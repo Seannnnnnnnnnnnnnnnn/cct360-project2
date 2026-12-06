@@ -38,6 +38,16 @@ function cardHTML(item) {
       </dialog>
     </div>`;
 }
+// ---------- Feature 1: dark mode toggle (every page) ----------
+const themeBtn = document.querySelector("#themeBtn");
+themeBtn.addEventListener("click", () => {
+  // data-bs-theme sits on the <html> tag, so Bootstrap switches every colour at once
+  const root = document.documentElement;
+  const goDark = root.getAttribute("data-bs-theme") !== "dark";
+  root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+  themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
+  themeBtn.setAttribute("aria-pressed", goDark);
+});
 
 if (cardList) {
   // Make a card for every item in data.js and put them on the page
