@@ -49,3 +49,17 @@
   .footer-links a + a {
     margin-left: var(--space-md);
   }
+
+  .card {
+    border-radius: var(--radius);
+  }
+  
+  .card-img-top {
+    aspect-ratio: 5 / 3;
+    object-fit: cover;
+  }
+  
+  /* Closed pop-ups are invisible but still leave blank space under the footer */
+  .dialog:not([open]) {
+    display: none;
+  }
