@@ -38,7 +38,89 @@
           </div>
         </nav>
       </header>
+     <main class="container">
 
+        <section class="my-4">
+          <h1>ROCSAUT Sponsor Map</h1>
+          <p class="text-lg">A bilingual map that helps ROCSAUT members find sponsor shops and use their member offers, built for phones in Traditional Chinese and English.</p>
+          <a class="btn-solid theme-primary" href="https://rocsaut-sponsor-map.rocsaut.workers.dev">View the live map</a>
+        </section>
+    
+        <div class="row g-4">
+          <article class="md:col-8">
+            <h2>Overview</h2>
+            <p>Show members where each sponsor is and what its offer is, on a phone, in both languages.</p>
+            <p id="moreText" class="d-none">It also had to be simple enough for the next exec team to maintain. Language follows the browser and has a 中 / EN toggle.</p>
+            <button type="button" id="moreBtn" class="btn-subtle theme-secondary" aria-controls="moreText" aria-expanded="false">Read more</button>
+    
+            <div class="my-4">
+              <img src="images/sponsor-map.jpg" class="w-100" alt="The ROCSAUT Sponsor Map showing sponsor pins and clusters near UTM">
+            </div>
+            <div class="my-4">
+              <img src="images/card-help.jpg" width="340" alt="The How to use your card sheet in English and Traditional Chinese, with a sample membership card">
+            </div>
+    
+            <h2>Questions and answers</h2>
+            <div class="accordion">
+              <details class="accordion-item">
+                <summary class="accordion-header">
+                  What does the map show?
+                  <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                </summary>
+                <div class="accordion-body">One pin per spot. Shops in the same plaza share one pin that opens a list.</div>
+              </details>
+              <details class="accordion-item">
+                <summary class="accordion-header">
+                  How do members find an offer?
+                  <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                </summary>
+                <div class="accordion-body">Filters and search work in both languages, and a detail sheet shows the offer and directions.</div>
+              </details>
+              <details class="accordion-item">
+                <summary class="accordion-header">
+                  How is the sponsor data kept correct?
+                  <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                </summary>
+                <div class="accordion-body">The data is checked before every build, and errors say which entry to fix.</div>
+              </details>
+              <details class="accordion-item">
+                <summary class="accordion-header">
+                  What if the map cannot load on a phone?
+                  <svg class="accordion-icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="m2 5 6 6 6-6"/></svg>
+                </summary>
+                <div class="accordion-body">The site switches to a list.</div>
+              </details>
+            </div>
+    
+            <h2 class="mt-4">Key outcomes</h2>
+            <ul>
+              <li>21+ sponsors, partners and senior picks on the map</li>
+              <li>App is about 15 KB gzipped, and the map loads after the page appears</li>
+              <li>Language follows the browser and has a 中 / EN toggle</li>
+              <li>A "How to use your card" guide, shown in both languages at once</li>
+            </ul>
+          </article>
+    
+          <aside class="md:col-4">
+            <div class="p-4 border rounded-3">
+              <h2 class="text-xl">Project details</h2>
+              <dl class="meta-grid">
+                <dt>Date</dt>
+                <dd>October 2026, in progress</dd>
+                <dt>Category</dt>
+                <dd>Web app</dd>
+                <dt>Tools</dt>
+                <dd>Vite, TypeScript, Preact, MapLibre GL, OpenFreeMap</dd>
+                <dt>Client</dt>
+                <dd>ROCSAUT, Taiwanese Students' Association at UTM</dd>
+                <dt>My role</dt>
+                <dd>Developer</dd>
+              </dl>
+            </div>
+          </aside>
+        </div>
+    
+      </main>
       <footer class="site-footer">
         <p>&copy; 2026 Sean</p>
         <nav class="footer-links" aria-label="Contact links">
