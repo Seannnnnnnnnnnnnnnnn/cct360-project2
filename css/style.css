@@ -1,12 +1,14 @@
 /* CCT360 Project 2: design tokens, Bootstrap theme override and two custom layouts */
 
 :root {
-    /* Colors (same values as the Figma style guide) */
-    --color-primary: #c2410c;
+    /* Colors: warm cream, charcoal and terracotta (same values as the Figma style guide) */
+    --color-primary: #c85a32;
+    --color-primary-dark: #b24e28;
     --color-primary-contrast: #ffffff;
-    --color-bg: #fffaf5;
-    --color-surface: #fbf0e4;
-    --color-border: #ead9c6;
+    --color-text: #262322;
+    --color-bg: #faf7f2;
+    --color-surface: #e5ddd3;
+    --color-border: #d4c8ba;
   
     /* Spacing and radius */
     --space-sm: 8px;
@@ -14,25 +16,27 @@
     --radius: 8px;
   
     /* Override the Bootstrap primary theme tokens (light value, dark value) */
-    --bs-primary-base: var(--color-primary);
-    --bs-primary-bg: var(--color-primary);
+    --bs-primary-base: light-dark(#9e3e1b, #e8956f);
+    --bs-primary-bg: var(--color-primary-dark);
     --bs-primary-contrast: var(--color-primary-contrast);
-    --bs-primary-fg: light-dark(#c2410c, #fb923c);
-    --bs-primary-fg-emphasis: light-dark(#7c2d12, #fed7aa);
-    --bs-primary-bg-subtle: light-dark(#fde6d0, #3b2414);
-    --bs-primary-bg-muted: light-dark(#fbd5b0, #4d2f1a);
-    --bs-primary-border: light-dark(#e8a77a, #9a3412);
+    --bs-primary-fg: light-dark(#9e3e1b, #e8956f);
+    --bs-primary-fg-emphasis: light-dark(#6b2a12, #f5c9b3);
+    --bs-primary-bg-subtle: light-dark(#f3ddd1, #3a231a);
+    --bs-primary-bg-muted: light-dark(#ebcdbd, #4a2c20);
+    --bs-primary-border: light-dark(#d9a58e, #9a4a2b);
   }
   
   /* Dark mode versions of the page colors */
   [data-bs-theme="dark"] {
-    --color-bg: #1c1410;
-    --color-surface: #2b2118;
-    --color-border: #4a3a2c;
+    --color-text: #f2ece4;
+    --color-bg: #1f1b19;
+    --color-surface: #2e2927;
+    --color-border: #4a423d;
   }
   
   body {
     background-color: var(--color-bg);
+    color: var(--color-text);
   }
   
   /* Custom Flexbox layout: the footer on every page */
@@ -52,8 +56,9 @@
 
   .card {
     border-radius: var(--radius);
+    background-color: var(--color-surface);
   }
-  
+
   .card-img-top {
     aspect-ratio: 5 / 3;
     object-fit: cover;
@@ -63,7 +68,13 @@
   .dialog:not([open]) {
     display: none;
   }
-  
+
   .is-saved {
-    outline: 3px solid var(--bs-primary-border);
+    outline: 3px solid var(--color-primary);
+  }
+
+
+.navbar {
+    background-color: var(--color-surface);
+    border-bottom: 1px solid var(--color-border);
   }
