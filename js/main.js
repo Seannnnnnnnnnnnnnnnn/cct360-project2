@@ -85,3 +85,73 @@ if (moreBtn) {
     moreBtn.setAttribute("aria-expanded", !isHidden);
   });
 }
+
+// ---------- Feature 4: live character counter and form check (contact.html) ----------
+const contactForm = document.querySelector("#contactForm");
+const message = document.querySelector("#message");
+const charCount = document.querySelector("#charCount");
+
+// Shows how many characters are typed so far, out of the max
+function updateCharCount() {
+  charCount.textContent = `${message.value.length} / ${message.maxLength} characters`;
+}
+
+// Puts a red error message under one field
+function showError(input, text) {
+  input.classList.add("is-invalid");
+  document.querySelector(`#${input.id}Feedback`).textContent = text;
+}
+
+// Takes the error message off one field
+function clearError(input) {
+  input.classList.remove("is-invalid");
+  document.querySelector(`#${input.id}Feedback`).textContent = "";
+}
+
+// Checks one field and gives back true if it is okay
+function checkField(input) {
+  clearError(input);
+  if (input.validity.valueMissing) {
+    showError(input, input.type === "checkbox" ? "Please tick this box." : "This field is required.");
+    return false;
+  }
+  if (input.validity.typeMismatch) {
+    showError(input, "Enter a valid email address.");
+    return false;
+  }
+  if (input.validity.tooShort) {
+    showError(input, `Please write at least ${input.minLength} characters.`);
+    return false;
+  }
+  return true;
+}
+
+if (contactForm) {
+  updateCharCount();
+  message.addEventListener("input", updateCharCount);
+
+  contactForm.addEventListener("submit", event => {
+    event.preventDefault();
+    let allGood = true;
+    contactForm.querySelectorAll("[required]").forEach(field => {
+      if (!checkField(field)) allGood = false;
+    });
+    if (!allGood) {
+      contactForm.querySelector(".is-invalid").focus();
+      return;
+    }
+    const firstName = document.querySelector("#firstName");
+    const confirmBox = document.querySelector("#confirmBox");
+    confirmBox.textContent = `Thanks, ${firstName.value}! I will reply soon.`;
+    confirmBox.classList.remove("d-none");
+    contactForm.reset();
+    updateCharCount();
+  });
+
+  // Check the field again as soon as the visitor starts fixing it
+  contactForm.addEventListener("input", event => {
+    if (event.target.classList.contains("is-invalid")) {
+      checkField(event.target);
+    }
+  });
+}
