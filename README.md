@@ -1,15 +1,15 @@
-# Sean | Portfolio (CCT360 Project 2)
+# Sean Wong (1010959018) & Justin Chang (1010874396) | Portfolio (CCT360 Project 2)
 
-A 3-page interactive portfolio for CCT360H5 Web Development and Design II. It extends my Project 1 portfolio. The case study is the ROCSAUT Sponsor Map, a bilingual map I built for the Taiwanese Students' Association at UTM.
+A 3-page interactive portfolio for CCT360H5 Web Development and Design II. It extends Sean‘s Project 1 portfolio. The case study is the ROCSAUT Sponsor Map, a bilingual map we built for the Taiwanese Students' Association at UTM.
 
 - **Live site:** https://seannnnnnnnnnnnnnnnn.github.io/cct360-project2/
 - **Repo:** https://github.com/Seannnnnnnnnnnnnnnnn/cct360-project2
-- **Figma blueprint:** https://www.figma.com/design/DtT3KUji3RWtSbnk0AhXQo/CCT360-Project-2?node-id=0-1&t=aDrEhdGLe7QdyYCM-1
+- **Figma blueprint:** https://www.figma.com/design/DtT3KUji3RWtSbnk0AhXQo/CCT360-Project-2?node-id=0-1&t=tVYALl38aPXzuDK0-1
 
 ## Team
 
-- **Sean Wong:** main developer (HTML, CSS, JavaScript), the data, the images and alt text, and the git history.
-- **Justin Chang:** the Figma blueprint (frames and style guide), assist code.
+- **Sean Wong:** main developer (HTML, CSS, JavaScript), the data, the images and alt text, the git history, and contributed to the README.
+- **Justin Chang:** the Figma blueprint (frames and style guide), assist code, and contributed to the README.
 
 ## Pages
 
@@ -30,9 +30,9 @@ Warm cream, charcoal and terracotta. The aim was an approachable, editorial look
 | Cards, navbar, footer | Sand | `#E5DDD3` |
 | Accent | Terracotta | `#C85A32` |
 
-Buttons use a slightly deeper terracotta (`#B24E28`) and links use `#9E3E1B`, so white text and link text stay easy to read. Dark mode uses warm dark browns instead of black. The colours, spacing and radius are CSS variables at the top of `css/style.css`, and I override Bootstrap's primary colour tokens there so every Bootstrap button and badge matches.
+Buttons use a slightly deeper terracotta (`#B24E28`) and links use `#9E3E1B`, so white text and link text stay easy to read. Dark mode uses warm dark browns instead of black. The colours, spacing and radius are CSS variables at the top of `css/style.css`, and we override Bootstrap's primary colour tokens there so primary-themed Bootstrap components match the design.
 
-I used Bootstrap 6 (the course files). Two layouts are my own CSS: **Flexbox** for the footer and **CSS Grid** for the Project details box on the case study page.
+We used Bootstrap 6 (the course files). Two layouts are our own CSS: **Flexbox** for the footer and **CSS Grid** for the Project details box on the case study page.
 
 ## Design (Figma)
 
@@ -80,7 +80,7 @@ design/   Figma exports
 - Bootstrap 6 CSS and JS are the files provided by the course.
 
 ## AI statement
-I used Claude as a support tool throughout this project, while keeping the core vision and direction my own. I decided to extend my Project 1 portfolio, chose the ROCSAUT Sponsor Map as my case study, coordinated the workload with my groupmate, selected the cream and terracotta theme, and wrote all the content based on my own experience. Claude helped me plan the structure, test-run the site, catch bugs, and identify areas for improvement. When I requested specific adjustments—like fixing colour contrast or refining the tablet layout—Claude updated the code and ran automated tests to check for errors. I also made sure to prompt Claude to keep the JavaScript aligned with the exact concepts we covered in class.
+We used Claude as a support tool throughout this project, while keeping the core vision and direction our own. Sean decided to extend my Project 1 portfolio, chose the ROCSAUT Sponsor Map as his case study, coordinated the workload with his groupmate, selected the cream and terracotta theme, and wrote all the content based on Sean's own experience. Claude helped us plan the structure, test-run the site, catch bugs, and identify areas for improvement. When we requested specific adjustments—like fixing colour contrast or refining the tablet layout—Claude updated the code and ran automated tests to check for errors. We also made sure to prompt Claude to keep the JavaScript aligned with the exact concepts we covered in class. Justin used ChatGPT to assist with his overall design direction, specifically in text styles, color styles, and also layout ideas to check if the prototype fits all of the requirement and rubric in the instruction for the figma part. In addition, ChatGPT and Claude also helped with us in the structure of how to write down detailed information in README, such as more clearly expressed content.
 
 ## Known limits
 
