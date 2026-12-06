@@ -3,7 +3,7 @@
 // Code for just one page is inside an if, because querySelector
 // gives back null when that page doesn't have the element.
 
-// ---------- Cards from data (index.html) ----------
+// ---------- Cards from data and Feature 2: saved counter (index.html) ----------
 const savedIds = [];
 const savedCount = document.querySelector("#savedCount");
 const cardList = document.querySelector("#cardList");
@@ -38,18 +38,36 @@ function cardHTML(item) {
       </dialog>
     </div>`;
 }
-// ---------- Feature 1: dark mode toggle (every page) ----------
-const themeBtn = document.querySelector("#themeBtn");
-themeBtn.addEventListener("click", () => {
-  // data-bs-theme sits on the <html> tag, so Bootstrap switches every colour at once
-  const root = document.documentElement;
-  const goDark = root.getAttribute("data-bs-theme") !== "dark";
-  root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
-  themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
-  themeBtn.setAttribute("aria-pressed", goDark);
-});
 
 if (cardList) {
-  // Make a card for every item in data.js and put them on the page
-  cardList.innerHTML = items.map(cardHTML).join("");
-}
+    // Make a card for every item in data.js and put them on the page
+    cardList.innerHTML = items.map(cardHTML).join("");
+  
+    // One click listener on the whole list covers every Save button
+    cardList.addEventListener("click", event => {
+      const btn = event.target.closest(".save-btn");
+      if (!btn) return;
+      const id = Number(btn.dataset.id);
+      // toggle gives back true when the class was just added
+      const isSaved = btn.classList.toggle("is-saved");
+      btn.textContent = isSaved ? "Saved" : "Save";
+      btn.setAttribute("aria-pressed", isSaved);
+      if (isSaved) {
+        savedIds.push(id);
+      } else {
+        savedIds.splice(savedIds.indexOf(id), 1);
+      }
+      savedCount.textContent = savedIds.length;
+    });
+  }
+  
+  // ---------- Feature 1: dark mode toggle (every page) ----------
+  const themeBtn = document.querySelector("#themeBtn");
+  themeBtn.addEventListener("click", () => {
+    // data-bs-theme sits on the <html> tag, so Bootstrap switches every colour at once
+    const root = document.documentElement;
+    const goDark = root.getAttribute("data-bs-theme") !== "dark";
+    root.setAttribute("data-bs-theme", goDark ? "dark" : "light");
+    themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
+    themeBtn.setAttribute("aria-pressed", goDark);
+  });
