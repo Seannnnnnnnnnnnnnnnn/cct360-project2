@@ -38,7 +38,56 @@
         </div>
       </nav>
     </header>
-  
+    <main class="container">
+
+        <h1 class="my-4">Contact</h1>
+    
+        <form id="contactForm" class="row g-3" novalidate>
+          <div class="md:col-6 form-field">
+            <label for="firstName" class="form-label">First name</label>
+            <input type="text" class="form-control" id="firstName" required aria-describedby="firstNameFeedback">
+            <div id="firstNameFeedback" class="invalid-feedback"></div>
+          </div>
+          <div class="md:col-6 form-field">
+            <label for="lastName" class="form-label">Last name</label>
+            <input type="text" class="form-control" id="lastName" required aria-describedby="lastNameFeedback">
+            <div id="lastNameFeedback" class="invalid-feedback"></div>
+          </div>
+          <div class="md:col-6 form-field">
+            <label for="email" class="form-label">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="name@example.com" required aria-describedby="emailFeedback">
+            <div id="emailFeedback" class="invalid-feedback"></div>
+          </div>
+          <div class="md:col-6 form-field">
+            <label for="topic" class="form-label">Topic</label>
+            <select class="form-control" id="topic" required aria-describedby="topicFeedback">
+              <option value="">Choose one</option>
+              <option value="internship">Internship or co-op</option>
+              <option value="case-study">Question about the case study</option>
+              <option value="other">Something else</option>
+            </select>
+            <div id="topicFeedback" class="invalid-feedback"></div>
+          </div>
+          <div class="col-12 form-field">
+            <label for="message" class="form-label">Message</label>
+            <textarea class="form-control" id="message" rows="4" minlength="10" maxlength="300" required aria-describedby="charCount messageFeedback"></textarea>
+            <p id="charCount"></p>
+            <div id="messageFeedback" class="invalid-feedback"></div>
+          </div>
+          <div class="col-12 form-field">
+            <input type="checkbox" id="consent" class="check" required aria-describedby="consentFeedback">
+            <label for="consent">I agree to be contacted</label>
+            <div id="consentFeedback" class="invalid-feedback"></div>
+          </div>
+          <div class="col-12">
+            <button type="submit" class="btn-solid theme-primary">Send</button>
+          </div>
+        </form>
+    
+        <!-- main.js shows the thank-you message in this box -->
+        <div id="confirmBox" class="d-none mt-4" role="status"></div>
+    
+      </main>
     <footer class="site-footer">
       <p>&copy; 2026 Sean</p>
       <nav class="footer-links" aria-label="Contact links">
