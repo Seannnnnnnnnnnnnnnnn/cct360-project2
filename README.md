@@ -1,4 +1,4 @@
-# Sean Wong (1010959018) & Justin Chang (1010874396) | Portfolio (CCT360 Project 2)
+# Sean Wong  & Justin Chang | Portfolio (CCT360 Project 2)
 
 A 3-page interactive portfolio for CCT360H5 Web Development and Design II. It extends Sean‘s Project 1 portfolio. The case study is the ROCSAUT Sponsor Map, a bilingual map we built for the Taiwanese Students' Association at UTM.
 
