@@ -71,3 +71,17 @@ if (cardList) {
     themeBtn.textContent = goDark ? "Light mode" : "Dark mode";
     themeBtn.setAttribute("aria-pressed", goDark);
   });
+
+
+// ---------- Feature 3: Read more / Show less (detail.html) ----------
+const moreBtn = document.querySelector("#moreBtn");
+const moreText = document.querySelector("#moreText");
+
+if (moreBtn) {
+  moreBtn.addEventListener("click", () => {
+    // toggle gives back true when d-none was just added, meaning the text is hidden again
+    const isHidden = moreText.classList.toggle("d-none");
+    moreBtn.textContent = isHidden ? "Read more" : "Show less";
+    moreBtn.setAttribute("aria-expanded", !isHidden);
+  });
+}
