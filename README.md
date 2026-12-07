@@ -1,6 +1,6 @@
 # Sean Wong  & Justin Chang | Portfolio (CCT360 Project 2)
 
-A 3-page interactive portfolio for CCT360H5 Web Development and Design II. It extends Sean‘s Project 1 portfolio. The case study is the ROCSAUT Sponsor Map, a bilingual map we built for the Taiwanese Students' Association at UTM.
+A 3-page interactive portfolio for CCT360H5 Web Development and Design II. It extends Sean‘s Project 1 portfolio, with Justin's insights and notions on UI/UX. The case study is the ROCSAUT (Taiwan Republic of China Student Association at the University of Toronto) Sponsor Map, a bilingual map we built for the Taiwanese Students' Association at UTM.
 
 - **Live site:** https://seannnnnnnnnnnnnnnnn.github.io/cct360-project2/
 - **Repo:** https://github.com/Seannnnnnnnnnnnnnnnn/cct360-project2
@@ -80,7 +80,8 @@ design/   Figma exports
 - Bootstrap 6 CSS and JS are the files provided by the course.
 
 ## AI statement
-We used Claude as a support tool throughout this project, while keeping the core vision and direction our own. Sean decided to extend his Project 1 portfolio with collaboration with Justin from UI/UX perspective, chose the ROCSAUT Sponsor Map as his case study, coordinated the workload with his groupmate, selected the cream and terracotta theme, and wrote all the content based on Sean's own experience. Claude helped us plan the structure, test-run the site, catch bugs, and identify areas for improvement. When we requested specific adjustments—like fixing colour contrast or refining the tablet layout—Claude updated the code and ran automated tests to check for errors. We also made sure to prompt Claude to keep the JavaScript aligned with the exact concepts we covered in class. Justin used ChatGPT to assist with his overall design direction, specifically in text styles, color styles, and also layout ideas to check if the prototype fits all of the requirement and rubric in the instruction for the figma part. In addition, ChatGPT and Claude also helped with us in the structure of how to write down detailed information in README, such as more clearly expressed content.
+
+We used Claude and ChatGPT as our main support tools throughout this project, while keeping the core vision and direction our own. Sean decided to extend his Project 1 portfolio, and collaborate with Justin for UI/UX (Figma) portion. Sean chose the ROCSAUT Sponsor Map as his case study, coordinated the workload with Justin, selected the cream and terracotta theme, and wrote all the content based on Sean's own personal experience. Claude helped Sean plan the structure, test-run the site, catch bugs, and identify areas for improvement. When Sean requested specific adjustments—like fixing colour contrast or refining the tablet layout—Claude updated the code and ran automated tests to check for errors. Sean also made sure to prompt Claude to keep the JavaScript aligned with the exact concepts we covered in class. Justin used ChatGPT to assist with his overall design direction, specifically in text styles, color styles, and also layout ideas to check if the prototype fits all of the requirement and rubric in the instruction for the Figma part. In addition, ChatGPT and Claude also helped with us in the structure of how to write down detailed information in README, such as more clearly expressed content.
 
 ## Known limits
 
