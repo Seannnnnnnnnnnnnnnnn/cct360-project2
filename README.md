@@ -8,8 +8,8 @@ A 3-page interactive portfolio for CCT360H5 Web Development and Design II. It ex
 
 ## Team
 
-- **Sean Wong:** main developer (HTML, CSS, JavaScript), the data, the images and alt text, the git history, and contributed to the README.
-- **Justin Chang:** the Figma blueprint (frames and style guide), assist code, and contributed to the README.
+- **Sean Wong:** Main developer (HTML, CSS, JavaScript), the data, the images and alt text, the git history, and contributed to the README.
+- **Justin Chang:** Main UI/UX designer responsible for the Figma blueprint (frames and style guide), assist code, and contributed to the README.
 
 ## Pages
 
