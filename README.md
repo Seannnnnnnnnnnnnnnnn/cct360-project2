@@ -9,7 +9,7 @@ A 3-page interactive portfolio for CCT360H5 Web Development and Design II. It ex
 ## Team
 
 - **Sean Wong:** Main developer (HTML, CSS, JavaScript), the data, the images and alt text, the git history, and contributed to the README.
-- **Justin Chang:** Main UI/UX designer responsible for the Figma blueprint (frames and style guide), assist code, and contributed to the README.
+- **Justin Chang:** Main UI/UX designer responsible for the Figma blueprint (frames and style guide), assisted with code, and contributed to the README.
 
 ## Pages
 
@@ -75,7 +75,7 @@ design/   Figma exports
 
 ## Images and credits
 
-- `images/sponsor-map.jpg` and `images/card-help.jpg`: my own screenshots of the ROCSAUT Sponsor Map.
+- `images/sponsor-map.jpg` and `images/card-help.jpg`: Sean‘s own screenshots of the ROCSAUT Sponsor Map.
 - The other card graphics (`thule-na`, `thule-malmo`, `rocsaut`, `utehksa`, `willing-industry`, `education`, `languages`) and `favicon.svg` are simple SVG graphics generated with Claude as placeholders. They contain only text and shapes, no logos or photos.
 - Bootstrap 6 CSS and JS are the files provided by the course.
 
